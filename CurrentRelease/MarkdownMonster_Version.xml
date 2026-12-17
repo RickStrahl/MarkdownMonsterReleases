@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <VersionInfo>
-   <Version>5.0.0.2</Version>   
-   <PreviewVersion>5.0.0.2</PreviewVersion>
-   <ReleaseDate>December 12, 2026</ReleaseDate>
-   <Title>Markdown Monster 5.0.0.2 is now available</Title>
+   <Version>5.0.0.7</Version>   
+   <PreviewVersion>5.0.0.7</PreviewVersion>
+   <ReleaseDate>December 16, 2026</ReleaseDate>
+   <Title>Markdown Monster 5.0.0.7 is now available</Title>
    <Detail>
 This update adds many enhancements:
 * Switched to Monaco Editor Platform
