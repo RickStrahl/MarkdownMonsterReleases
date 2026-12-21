@@ -1,18 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <VersionInfo>
-   <Version>5.0.0.7</Version>   
-   <PreviewVersion>5.0.0.7</PreviewVersion>
-   <ReleaseDate>December 16, 2026</ReleaseDate>
-   <Title>Markdown Monster 5.0.0.7 is now available</Title>
-   <Detail>
-This update adds many enhancements:
-* Switched to Monaco Editor Platform
-* Support for inline Diffs 
-* Minimap support
-* Razor, Http, Curl Syntax Highlighting editor and preview
-* Improved Preview Sync Performance
-* Editor/Preview Ratio now stays fixed
-* AI Summaries, Text Cleanup, Translation and Image Gen
-* plus [much more...](https://github.com/RickStrahl/MarkdownMonster/blob/main/Changelog.md)
-</Detail>
+   <Version>5.0.0.10</Version>   
+   <PreviewVersion>5.0.0.10</PreviewVersion>
+   <ReleaseDate>December 21, 2026</ReleaseDate>
+   <Title>Markdown Monster 5.0.0.10 Beta is now available</Title>
+   <Detail><![CDATA[
+Version 5 adds many enhancements:
+* Multi-pane editing of multiple documents
+* Application localization (experimental)
+* Improved startup performance
+* Live diff viewer updates when external documents change
+* View diffs inline or side by side
+* New visual table designer for initial table creation
+* Right-to-left text support
+* Collapsible headers in the document outline
+* Numerous performance improvements for startup and editing
+* Plus [much more...](https://github.com/RickStrahl/MarkdownMonster/blob/main/Changelog.md)
+]]></Detail>
 </VersionInfo>
