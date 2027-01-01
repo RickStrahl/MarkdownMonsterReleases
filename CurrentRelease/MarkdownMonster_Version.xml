@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <VersionInfo>
-   <Version>5.0.0.10</Version>   
-   <PreviewVersion>5.0.0.10</PreviewVersion>
-   <ReleaseDate>December 21, 2026</ReleaseDate>
-   <Title>Markdown Monster 5.0.0.10 Beta is now available</Title>
+   <Version>5.0.0.11</Version>   
+   <PreviewVersion>5.0.0.11</PreviewVersion>
+   <ReleaseDate>December 31, 2026</ReleaseDate>
+   <Title>Markdown Monster 5.0.0.11 Beta is now available</Title>
    <Detail><![CDATA[
 Version 5 adds many enhancements:
 * Multi-pane editing of multiple documents
